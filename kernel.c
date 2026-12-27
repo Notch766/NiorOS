@@ -1,5 +1,8 @@
-int main(void) {
-	//test
-//test2
-// test34
+int printf(const char *name, ...);
+
+int main (void) {
+
+	printf("Hello World!");
+
+	return 0;
 }
